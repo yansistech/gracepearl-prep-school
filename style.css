@@ -29,6 +29,15 @@
           overflow-x: hidden;
         }
 
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
         /* Scroll offset for anchor links */
         section {
           scroll-margin-top: 100px;
@@ -49,10 +58,11 @@
         /* ------------------ NAVBAR ------------------ */
 
 
-        .navbar {
-          max-width: 1200px;
-          margin: auto;
-          padding: 15px 20px;
+       .navbar {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 20px;
           display: flex;
           align-items: center;
           justify-content: space-between;
@@ -338,6 +348,24 @@
             justify-content: center;
           }
         }
+@media(max-width:900px) {
+  .hero-image img {
+    width: 100%;
+  }
+}
+@media(max-width:600px) {
+  .hero-text strong {
+    font-size: 28px;
+  }
+
+  .hero-text h1 span {
+    font-size: 30px;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+}
 
         /* ================= ABOUT PAGE ================= */
 
